@@ -1,0 +1,30 @@
+body { background-color: #2626af; font-family: 'Segoe UI', sans-serif; }
+
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Customização do input range para combinar com a marca */
+.form-range::-webkit-slider-thumb {
+    background: #06285a;
+}
+
+.pagination .page-link {
+    border: none;
+    color: #1d1515;
+    margin: 0 5px;
+    border-radius: 8px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #3461a5;
+}
